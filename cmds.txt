@@ -1,0 +1,1 @@
+yolo task=detect mode=train epochs=120 data=data_custom.yaml model=yolo11m.pt imgsz=640 batch=2

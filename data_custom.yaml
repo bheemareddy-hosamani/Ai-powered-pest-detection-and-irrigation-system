@@ -1,0 +1,4 @@
+train: E:\pest detection\pest detection using yolo\train
+val: E:\pest detection\pest detection using yolo\val
+nc: 4
+names: ["moth", "weevil", "grasshopper", "snail"]
